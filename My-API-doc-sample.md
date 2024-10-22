@@ -33,6 +33,8 @@ You can use the APIs to check financial balance.
 ### Balance:
 Using the Balance endpoint, you can check the balance on your credit card.
 
+{{baseUrl}}/v1/balance
+
 
 
 
