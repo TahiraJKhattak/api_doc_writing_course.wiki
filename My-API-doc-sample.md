@@ -33,8 +33,32 @@ You can use the APIs to check financial balance.
 ### Balance:
 Using the Balance endpoint, you can check the balance on your credit card.
 
-{{baseUrl}}/v1/balance
+`{{baseUrl}}/v1/balance`
 
+## Response
+the response will return standard code: 200
 
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "aed",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "aed",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
 
 
