@@ -61,4 +61,5 @@ the response will return standard code: 200
     ]
 }`
 
-
+## Parameters:
+detail about the parameter.
