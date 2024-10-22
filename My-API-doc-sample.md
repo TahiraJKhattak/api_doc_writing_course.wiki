@@ -27,7 +27,11 @@ Next, in Postman:
 
 other supported authentication options include: OAuth 1.0, OAth 2.0, Digest Auth.
 
-## Functionality: You can use the APIs to check financial balance.
+## Functionality: 
+You can use the APIs to check financial balance.
+
+### Balance:
+Using the Balance endpoint, you can check the balance on your credit card.
 
 
 
