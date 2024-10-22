@@ -3,7 +3,7 @@ My API doc sample for the API doc course on Udemy.
 
 # Sample Stripe API doc
 ## Introduction
--> What is Stripe API? What is it about? 
+### What is Stripe API? What is it about? 
 It is an API for financial services.
 
 ## How to connect to the Stripe API
